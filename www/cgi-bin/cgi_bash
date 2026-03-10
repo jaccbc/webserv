@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+
+# Required CGI header
+printf "Status: 200 OK\r\n"
+printf "Content-Type: text/html; charset=utf-8\r\n"
+printf "\r\n"
+
+printf "<html><body>\n"
+printf "<h1>CGI Bash Script</h1>\n"
+printf "<pre>\n"
+printf "<h2>$REQUEST_METHOD REQUEST Environment</h2>\n"
+printf "<details>\n"
+printenv
+printf "</details>\n"
+if [ "$REQUEST_METHOD" == "POST" ]; then
+  if [ -n "$CONTENT_LENGTH" ]; then
+    dd bs=1 count="$CONTENT_LENGTH" 2>/dev/null
+  fi
+elif [ "$REQUEST_METHOD" == "GET" ]; then
+        printf "<h3>I like <b>$1</b>!</h3>\n"
+        printf "<pre>\n"
+        cat $1
+        printf "</pre>\n"
+fi
+printf "</body></html>"
