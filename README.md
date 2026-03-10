@@ -167,7 +167,7 @@ curl -i -X DELETE \
 ### CGI Execution
 
 ```bash
-curl -i http://127.0.0.1:8080/scripts/run.py
+curl -i http://127.0.0.1:8080/scripts/42.sh
 ```
 
 ---
