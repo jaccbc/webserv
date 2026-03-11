@@ -4,7 +4,7 @@
 
 ## Description
 
-Webserv is a fully functional HTTP/1.x server written in **C++98**, built from scratch as part of the 42 School curriculum.
+Webserv is a fully functional HTTP/1.1 server written in **C++98**, built from scratch as part of the 42 School curriculum.
 
 The goal of this project is to understand how web servers work internally by implementing core HTTP features manually, without using external web frameworks or networking libraries.
 
